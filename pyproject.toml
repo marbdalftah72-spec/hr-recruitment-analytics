@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hr-recruitment-analytics"
+version = "1.0.0"
+description = "Recruitment pipeline, scoring, and hiring analytics in pure Python"
+authors = [{ name = "Ammar" }]
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+hr-recruitment-analytics = "hr_recruitment_analytics.cli:main"
+
+[tool.setuptools]
+packages = ["hr_recruitment_analytics"]
