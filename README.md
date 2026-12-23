@@ -13,7 +13,7 @@ command line.
 ## Quick start
 
 ```bash
-cd project34-hr-recruitment-analytics
+cd hr-recruitment-analytics
 python -m hr_recruitment_analytics --db data.json demo
 python -m hr_recruitment_analytics --db data.json report
 python -m hr_recruitment_analytics --db data.json dashboard
